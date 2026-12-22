@@ -88,8 +88,15 @@ html:not(.js) .view { display: block; margin-bottom: 64px; }
 
 .pub { padding: 18px 0; border-top: 1px solid var(--line); }
 .pub:first-of-type { border-top: none; padding-top: 0; }
-.pub .yr { font-size: 13px; color: var(--accent); font-weight: 600; font-variant-numeric: tabular-nums; margin: 0; }
+/* One heading per year, with its entries indented beneath it */
+.pub-year { margin: 0 0 40px; }
+.view .yr-head {
+  font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--accent); font-variant-numeric: tabular-nums; margin: 0 0 4px;
+}
+.pub-year .pub { margin-left: 4px; padding-left: 20px; border-left: 2px solid var(--line); }
 .pub .t { font-size: 17px; font-weight: 500; margin: 2px 0 4px; line-height: 1.4; }
+.pub .pub-num { color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; margin-right: 4px; }
 .pub .a { font-size: 14px; color: var(--muted); margin: 0 0 6px; }
 .pub .l { font-size: 14px; margin: 0; }
 .pub .l a { margin-right: 14px; }
